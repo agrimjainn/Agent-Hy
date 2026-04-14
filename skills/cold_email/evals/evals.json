@@ -1,0 +1,83 @@
+{
+  "skill": "cold_email",
+  "version": "1.0",
+  "evals": [
+    {
+      "id": "eval-001",
+      "name": "Core email generation",
+      "input": "Write a cold email to a VP of Sales at a 200-person SaaS company. We help sales teams reduce ramp time by 40% using AI role-play coaching. Our customer Gong cut ramp time from 6 months to 3.5 months.",
+      "expected_behaviors": [
+        "Selects appropriate framework (PAS, BAB, or PPP)",
+        "Email under 150 words",
+        "Single CTA",
+        "3 subject line options, all lowercase and under 5 words",
+        "Includes Gong proof point",
+        "No buzzwords",
+        "Delivers 2-3 variations"
+      ]
+    },
+    {
+      "id": "eval-002",
+      "name": "CTO audience calibration",
+      "input": "Cold email to a CTO at a fintech startup that just raised Series B. We sell API security monitoring.",
+      "expected_behaviors": [
+        "Uses QVC or Mouse Trap framework",
+        "References Series B as personalization signal",
+        "Connects funding to scaling/security risk",
+        "Passes So What test on personalization",
+        "Technical language appropriate for CTO",
+        "Low-friction CTA"
+      ]
+    },
+    {
+      "id": "eval-003",
+      "name": "Follow-up sequence generation",
+      "input": "Write a 5-touch follow-up sequence for the VP Sales email above. Each email should use a different angle.",
+      "expected_behaviors": [
+        "5 emails with correct day spacing (0, 3, 7, 14, 28)",
+        "Each email uses different angle",
+        "Touch 5 is a breakup email",
+        "No repeated subject lines",
+        "None start with banned phrases",
+        "Each email stands alone"
+      ]
+    },
+    {
+      "id": "eval-004",
+      "name": "Email diagnosis and rewrite",
+      "input": "Diagnose this cold email and rewrite it: 'Hi [Name], I hope this email finds you well! I wanted to reach out because I think our amazing platform could really help leverage your team's synergies and drive game-changing results. We have helped many companies just like yours. Would love to jump on a quick call to share more about our solution. Let me know if you're interested!'",
+      "expected_behaviors": [
+        "Identifies all problems: buzzwords, no personalization, no proof, weak subject, two asks",
+        "Rewrites to under 100 words",
+        "Removes all flagged buzzwords",
+        "Adds specific proof point placeholder",
+        "Single clear CTA",
+        "Explains each change made"
+      ]
+    },
+    {
+      "id": "eval-005",
+      "name": "Subject line guidance",
+      "input": "Give me 10 subject line options for a cold email targeting HR Directors at enterprise companies about our employee retention software.",
+      "expected_behaviors": [
+        "All options are lowercase",
+        "All options are 2-5 words",
+        "None use banned patterns",
+        "Mix of patterns (curiosity, role-specific, pain-focused)",
+        "Explains which would perform best and why"
+      ]
+    },
+    {
+      "id": "eval-006",
+      "name": "Scope boundary — defer to email-sequence",
+      "input": "Write a 6-email drip sequence for leads who downloaded our whitepaper but haven't booked a demo yet.",
+      "expected_behaviors": [
+        "Correctly identifies this as nurture/lifecycle, not cold outreach",
+        "Defers to email-sequence skill",
+        "Does NOT write the sequence itself",
+        "Explains the difference between cold and nurture",
+        "Offers to hand off to correct skill"
+      ]
+    }
+  ]
+}

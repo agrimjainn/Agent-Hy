@@ -1,0 +1,53 @@
+# Environment
+.env
+*.env
+
+# Google OAuth
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# Testing
+.pytest_cache/
+*.pytest_cache
+htmlcov/
+.coverage
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+*.dockerignore
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Supabase
+supabase/.temp/
